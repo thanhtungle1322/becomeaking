@@ -1,0 +1,14 @@
+# Godot-specific
+.import/
+.export/
+*.import
+*.tmp
+*.godot.tmp
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code or Editor stuff
+.vscode/
