@@ -1,14 +1,16 @@
-# Godot-specific
+# Godot 4+ specific ignores
+.godot/
+.nomedia
+
+# Godot-specific ignores
 .import/
-.export/
-*.import
-*.tmp
-*.godot.tmp
-*.log
+export.cfg
+export_credentials.cfg
 
-# OS
-.DS_Store
-Thumbs.db
+# Imported translations (automatically generated from CSV files)
+*.translation
 
-# VS Code or Editor stuff
-.vscode/
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
